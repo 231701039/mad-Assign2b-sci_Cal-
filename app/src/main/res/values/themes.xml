@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Ass2b" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.Ass2b" parent="Base.Theme.Ass2b" />
+
+    <style name="CalculatorButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:textColor">@color/dark_purple</item>
+        <item name="backgroundTint">@color/white</item>
+    </style>
+
+    <style name="CalculatorButton.Operator">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/purple_500</item>
+    </style>
+
+    <style name="CalculatorButton.Scientific">
+        <item name="android:textColor">@color/purple_700</item>
+        <item name="backgroundTint">@color/light_purple</item>
+    </style>
+</resources>
